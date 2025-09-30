@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CLOTHING</title>
+	<nav>
+		<ul class="nav-menu">
+			<li><a href="index.html">HOME</a></li>
+			<li><a href="traditional clothing.html">CLOTHING</a></li>
+			<li><a href="crafts and art.html">CRAFTS</a></li>
+			<li><a href="music and dances.html">MUSIC</li>
+			<li><a href="Contact & Feedback.html">CONTACT</a></li>
+			
+		</ul>
+	</nav>	
+	<style>
+		.nav-menu {
+	list-style: none;
+	display: flex;
+	gap: 30px;
+	background-color:#07f823 ;
+	padding: 15px;
+}
+.nav-menu li a {
+	text-decoration: none;
+	color: #f2fcfd ;
+	font-weight: bold;
+	transition: color 0.3s ease, background-color 0.3s ease;
+	padding: 8px 12px;
+	border-radius: 5px;
+}
+.nav-menu li a:hover {
+	color: #38FA4F ;
+	background-color:#4B0082 ;
+}
+body {
+	background-image: url(clothing3.webp);
+	color:#fbfafa ;
+
+
+}
+h1 {
+	text-align: center;
+	color:#fdfefe ;
+}
+p {
+	margin-top: 100px;
+
+}
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f0f0;
+}
+
+.product-grid {
+  display: grid;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.item:hover {
+  transform: scale(1.03);
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.item p {
+  padding: 12px;
+  font-size: 15px;
+  color: #333;
+  text-align: center;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap:20px;
+}.card{
+    background: #f9f9f9;
+    border: 2px solid #8B4513;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, background 0.3s;
+      }
+.card:hover{
+  background: #DEB887;
+  transform: transformY(-5px);
+}
+      
+
+.clothing-content {
+  display: none; 
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #ccc;
+  text-align: left; 
+}
+
+
+.clothing-content ul {
+  list-style-type: disc; 
+  padding-left: 20px;
+}
+
+.clothing-content ul li {
+  background: transparent; 
+  color: black; 
+  font-weight: normal; 
+  padding: 5px 0;
+  margin: 0;
+  }
+
+.clothing-content {
+  display: none; 
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #ccc;
+  text-align: left; 
+}
+
+
+.clothing-content ul {
+    list-style-type: disc; 
+    padding-left: 20px;
+}
+
+.clothing-content ul li {
+    background: transparent; 
+    color: black; 
+    font-weight: normal; 
+    padding: 5px 0;
+    margin: 0;
+}
+body div div  img {
+  width: 240px ;
+  height: 240px;
+}
+	</style>
+	<link rel="stylesheet" type="text/css" href="style2.css">	
+</head>
+<body>
+	<h1>TRADITONAL CLOTHING OF BASOTHO</h1>
+	<p>
+		Basotho traditional dress in a very special way that characterized by colorful Seshoeshoe dresses, vibrant blankets, and the distinctive conical straw hat, the Mokorotlo. Women wear seshoeshoe fabric in various designs and colors, often with blankets around their waists. Men wear kobo (blankets) and the conical hat as national attire. Older garments include sefaha sa letsopa (clay bead necklaces) for young girls and tseha (sheepskin undergarments) for boys
+	</p>
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCfZkL0gU6Fv3GD0R2MUdFi7gUrSjOXvd6Q&s" alt="TS'EHA" class="card-icon">
+			TS'EA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>Tsheha is one of the traditional basotho undergament,<br>
+						specifically a triangular piece of sheepskin worn by young boys in the past <br>
+						to cover their private parts, which was lengthened to cover more of the <br>legs as the boy grew older.this garment is a significant element of the basotho culture,<br>which boost a rich heritage of a traditional clothing and customs.</p>
+					</li>	
+				</ul>
+			</div>
+		</div>	
+	<div class="grid">		
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="seshoeshoe.png" alt="seshoeshoe" class="card-icon">	
+			SEHOESHOE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a distinctive printed cotton fabric deeply rooted in Lesotho. basoho  Worn proudly during weddings, initiation ceremonies, and cultural events. It represents dignity, continuity, and identity.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="bale.png" alt="setsiba" class="card-icon">
+			SETSIBA	
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							setsiba is what the basotho woman wear when they are from the initiation school.it is made from a cow skin.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="khoetsa.png" alt="khoetsa" class="card-icon">	
+			KHOETSA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is made up of an animal skin or it can be made of a threat
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="khotso.png" alt="khosto" class="card-icon">	
+			KHOTSO
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							it is made up of seeds for a particula tree, and this dreeses infants, it is worn around the waist, to monitor weight and protection against evil.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="leqapha.png" alt="leqapha" class="card-icon">	
+			LEQAPHA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a piece of cloth that is worn by the basotho man and it is worn like a diaper it is made from cotton cloth and safety pin. it is worn by shepherds and male initiates.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="lesira.png" alt="khoetsa" class="card-icon">	
+			LESIRA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							Veil made from grass,
+							thread and wool,
+							likholokoane from grass
+							and dress from sheep’s
+							skin its impotance is to protection of identity.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="lifaha.png" alt="sefaha" class="card-icon">	
+			sefaha
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is made up of coloured shaped beaats ans theey were used as a symbol of beauty.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="sefatla.png" alt="sefatla" class="card-icon">	
+			sefatla
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a basotho shoe that is made up of an animal skin 
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="khoetsa.png" alt="khoetsa" class="card-icon">	
+			KHOETSA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is made up of an animal skin . it is a leather stip that has hooked a clw or a tail of a skunk and its impotance is to protect a child against diseases and evil. And it identifies clans.
+						</p>
+					</li> 		
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="litopo.jpg" alt="litopo" class="card-icon">	
+			litopo
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this are known as gumboots they practically symbolise resilience especially in young boys who hred the cattles in rural places.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="matutuoane.png" alt="matutuoane" class="card-icon">	
+			MATUTUOANE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a pecial multi-coloured skin blanket . it is made from lion skin or leopard skin and its impotance is to inauguration to kingship throne
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>	
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="mokorotlo.jpg" alt="mokorotlo" class="card-icon">	
+			MOKOROTLO HAT
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							it is made from and twine and its importance is to protect agaist the sun, adonnment and it is natinal symbol or identity
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="selapi joroki.png" alt="sekapi or joroki" class="card-icon">
+			SELAPI OR JOROKI
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							its a pink flannel shirt and it is sleeveless and it a very big  shirt for prregnant woman worn around eighth month of pregnancy.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="serope sa motsoetse.png" alt="serope sa motsoetse" class="card-icon">	
+			SEROPE SA MOTSOETSE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="tuku.png" alt="TUKU" class="card-icon">	
+			TUKU
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							it is made from seshoeshoe cloth and many other different types of fabrics. it is used to cover head to complete outfit by married woman and it symbbolise respect and status.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="thethana.png" alt="thethana" class="card-icon">	
+			THETHANA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							It is made of Fibre, glass and copper
+							beads, leather
+							waistband and laces and it Serves as a skirt for young
+							girls and petticoat for women.
+						</p>
+					</li>
+				
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="seanamarena.png" alt="seanamarena" class="card-icon">
+			SEANAMARENA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a blanket made from wool in basotho culture it is worn for all occasions.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="red seanamarena.png" alt="seanamarena" class="card-icon">
+			RED SEANAMARENA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a blanket made from wool for male initiates.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="ts'ets'e.jfif" alt="ts'ets'e" class="card-icon">
+			TS'ETS'E
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							Its had that is worn by basotho man 
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="tsoili.webp" alt="tsoili" class="card-icon">
+			TSOILI
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							This is a had worn by the herd boys in lesotho 
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="letlama.Jpg" alt="letlama" class="card-icon">
+			LETLAMA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							this is a blanket made from wool in basotho culture it is worn for all occasions.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="dress.webp" alt="seshoeshoe" class="card-icon">
+			SESHESHOE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="letata.jpg" alt="letata" class="card-icon">
+			LETATA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="phate.jpg" alt="phate" class="card-icon">
+			PHATE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="s beads.jpg" alt="beads" class="card-icon">
+			BEADS
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="setea.jpg" alt="setea" class="card-icon">
+			SETEA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="skirt.jpg" alt="skirt" class="card-icon">
+			MOSE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="theola moea.webp" alt="theola moea" class="card-icon">
+			THEOLA MOYA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="tsoape.webp" alt="tsoape" class="card-icon">
+			TSOAPE
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="katiba.jfif" alt="katiba" class="card-icon">
+			KATIBA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="grid">	
+		<div class="card" onclick="toggleclothing(this)">
+			<img src="blanket5.jfif" alt="blanket" class="card-icon">
+			SEANAMARENA
+			<div class="clothing-content">
+				<ul>
+					<li>
+						<p>
+							
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+		
+</body>
+</html>.
